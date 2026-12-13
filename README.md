@@ -178,5 +178,5 @@ build artifacts.
 
 <!--AI_USAGE_DISCLOSED-->
 Anthropic's Claude Code using the models Claude Sonnet 5, Claude Opus 5, Claude Opus 4.8, and Claude Opus 5.5 and
-OpenAI's Codex using the models Claude Fable 5, Claude Opus 5, Claude Opus 5.5, Claude Sonnet 5, and Claude Sonnet 5.5
+OpenAI's Codex using the model GPT-6 Astra
 were used to accelerate the iteration of this project.

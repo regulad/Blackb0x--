@@ -1,3 +1,5 @@
+I'm archiving this repository, as I no longer have an Apple TV 3 to test with, so I can't follow this up. In addition, the limited CPU of the ATVs the project targets means there isn't much they can do once they are jailbroken. Sorry. Fortunately, since one of the goals of the project was reproducability, you should still be able to jailbreak your device provided you spend some time with the codebase and either a large langauge model or an extensive understanding of the I/O stack in XNU.
+
 # Blackb0x--
 
 [![wakatime](https://wakatime.com/badge/github/regulad/Blackb0x--.svg)](https://wakatime.com/badge/github/regulad/Blackb0x--)
@@ -177,6 +179,6 @@ build artifacts.
 ## LLM usage
 
 <!--AI_USAGE_DISCLOSED-->
-Anthropic's Claude Code using the models Claude Sonnet 5, Claude Opus 5, Claude Opus 4.8, and Claude Opus 5.5 and
+Anthropic's Claude Code using the models Claude Sonnet 5, Claude Opus 5, Claude Opus 4.8, Claude Opus 5.5, and Claude Sonnet 5.6 and
 OpenAI's Codex using the model GPT-6 Astra
 were used to accelerate the iteration of this project.
